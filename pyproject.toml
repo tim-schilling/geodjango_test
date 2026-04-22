@@ -1,0 +1,13 @@
+[project]
+name = "geodjango-test"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "django",
+    "psycopg2-binary",
+    "django-debug-toolbar",
+]
+
+[tool.uv.sources]
+django-debug-toolbar = { path = "../django-debug-toolbar", editable = true }
+

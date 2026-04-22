@@ -1,0 +1,11 @@
+<!doctype html>
+<html>
+<body>
+<h1>Locations from Belfast</h1>
+<ul>
+{% for loc in locations %}
+  <li>{{ loc.name }}: {{ loc.distance|floatformat:0 }} m</li>
+{% endfor %}
+</ul>
+</body>
+</html>
